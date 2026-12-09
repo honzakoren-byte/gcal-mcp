@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>gcal-mcp</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<h1>gcal-mcp</h1>
+<p><strong>gcal-mcp</strong> is a small personal tool that lets the owner's AI assistant (Claude) read and add events
+in the owner's own Google Calendar. It runs only on the owner's computer and is used by a single person, the owner.
+It is not a public service and nobody else can sign in to it.</p>
+<h2>What it does</h2>
+<ul>
+<li>Lists the owner's calendars and events (limited to calendars the owner has allowed).</li>
+<li>Creates and updates events on the owner's request. It never invites other people and never sends notifications.</li>
+<li>It cannot delete events and cannot change calendar sharing or account settings.</li>
+</ul>
+<h2>Google API scopes</h2>
+<ul>
+<li><code>https://www.googleapis.com/auth/calendar.events</code>: read, create and update events</li>
+<li><code>https://www.googleapis.com/auth/calendar.calendarlist.readonly</code>: see the list of calendars</li>
+</ul>
+<p><a href="privacy.html">Privacy policy</a></p>
+<footer>Maintained by GitHub user <a href="https://github.com/honzakoren-byte">honzakoren-byte</a>.</footer>
+</body></html>
